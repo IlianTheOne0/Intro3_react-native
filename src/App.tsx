@@ -1,8 +1,8 @@
-import { View } from "react-native";
-
 import "./utils/TriggerStyles";
 
-import HelloWorld from "./components/HelloWorld";
+import { View } from "react-native";
+
+import Player from "./components/Player";
 
 import { styles } from "./utils/Css";
 
@@ -10,7 +10,7 @@ function App()
 {
   return (
     <View style={styles.container}>
-      <HelloWorld/>
+		  <Player/>
     </View>
   );
 }
